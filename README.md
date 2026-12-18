@@ -3,6 +3,8 @@
 
 Human physicist-engineer (concepts) + AI agent (code/analysis). All experiments run live on **IBM ibm_marrakesh (156-qubit Heron r2)** via the IBM Quantum open plan. ~260 production jobs, Apr–Aug 2026. All job IDs below are verifiable on IBM Quantum.
 
+> **New (December 2026): [`piorun-ghz/`](piorun-ghz/)**, true GHZ fidelities (population + coherence) on `ibm_fez`, tree-grown vs line layouts with a fresh pre-run map, bootstrap error bars and all job IDs. Tree beats line at N = 20, 24 and 28 in two runs; F > 0.5 up to 20 qubits raw and 28 qubits after readout mitigation.
+
 ---
 
 ## 🔬 Empirical Quantum Circuit Benchmarks (IBM Marrakesh – 156 Qubits)

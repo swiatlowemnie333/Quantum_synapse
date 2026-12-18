@@ -1,0 +1,135 @@
+[
+  {
+    "job": "dbrg1vgk09pc73auvadg",
+    "cal_job": "dbrg2n1abdes73fpvhc0",
+    "N": 16,
+    "raw": {
+      "F": 0.4996,
+      "P00": 0.3755,
+      "P11": 0.2839,
+      "C": 0.3398,
+      "parity_points_used": 64
+    },
+    "mitigated": {
+      "F": 0.6937,
+      "P00": 0.4577,
+      "P11": 0.3774,
+      "C": 0.5523,
+      "parity_points_used": 64
+    }
+  },
+  {
+    "job": "dbrg3nmjjaos73aj0heg",
+    "cal_job": "dbrg4kujjaos73aj0igg",
+    "N": 20,
+    "raw": {
+      "F": 0.4411,
+      "P00": 0.3767,
+      "P11": 0.2188,
+      "C": 0.2868,
+      "parity_points_used": 80
+    },
+    "mitigated": {
+      "F": 0.6652,
+      "P00": 0.4784,
+      "P11": 0.3189,
+      "C": 0.5331,
+      "parity_points_used": 80
+    }
+  },
+  {
+    "job": "dbrga30k09pc73auvki0",
+    "cal_job": "dbrgaqejjaos73aj0q20",
+    "N": 16,
+    "raw": {
+      "F": 0.3641,
+      "P00": 0.3445,
+      "P11": 0.1758,
+      "C": 0.208,
+      "parity_points_used": 64
+    },
+    "mitigated": {
+      "F": 0.7007,
+      "P00": 0.4523,
+      "P11": 0.3699,
+      "C": 0.5792,
+      "parity_points_used": 64
+    }
+  },
+  {
+    "job": "dbrh4tmjjaos73aj1u9g",
+    "cal_job": "dbrh5r6jjaos73aj1vj0",
+    "N": 20,
+    "raw": {
+      "F": 0.1636,
+      "P00": 0.1118,
+      "P11": 0.1548,
+      "C": 0.0606,
+      "parity_points_used": 80
+    },
+    "mitigated": {
+      "F": 0.6061,
+      "P00": 0.4275,
+      "P11": 0.2836,
+      "C": 0.501,
+      "parity_points_used": 80
+    }
+  },
+  {
+    "job": "dbri406jjaos73aj3ksg",
+    "cal_job": "dbri6kfv5hds73dhshg0",
+    "N": 16,
+    "raw": {
+      "F": 0.3308,
+      "P00": 0.2544,
+      "P11": 0.2188,
+      "C": 0.1885,
+      "parity_points_used": 64
+    },
+    "mitigated": {
+      "F": 0.8521,
+      "P00": 0.5853,
+      "P11": 0.3958,
+      "C": 0.7232,
+      "parity_points_used": 64
+    }
+  },
+  {
+    "job": "dbri7fvv5hds73dhsjig",
+    "cal_job": "dbri8kpabdes73fq30e0",
+    "N": 20,
+    "raw": {
+      "F": 0.3647,
+      "P00": 0.3435,
+      "P11": 0.1724,
+      "C": 0.2134,
+      "parity_points_used": 80
+    },
+    "mitigated": {
+      "F": 0.6314,
+      "P00": 0.4863,
+      "P11": 0.2818,
+      "C": 0.4947,
+      "parity_points_used": 80
+    }
+  },
+  {
+    "job": "dbriannv5hds73dhsor0",
+    "cal_job": "dbribr9abdes73fq350g",
+    "N": 27,
+    "raw": {
+      "F": 0.1741,
+      "P00": 0.2188,
+      "P11": 0.0789,
+      "C": 0.0505,
+      "parity_points_used": 108
+    },
+    "mitigated": {
+      "F": 0.2882,
+      "P00": 0.377,
+      "P11": 0.1714,
+      "C": 0.0279,
+      "parity_points_used": 1
+    }
+  }
+]
